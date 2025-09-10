@@ -1,0 +1,69 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "passwordHash": "$2b$10$NjBsdWEJ1.fg/Rg5FQE1vOgXrWPbBhuPoZjFNOhu8YqgC/F3z9PYy",
+      "role": "admin"
+    },
+    {
+      "id": "u2",
+      "name": "Manager User",
+      "email": "manager@example.com",
+      "passwordHash": "$2b$10$NjBsdWEJ1.fg/Rg5FQE1vOgXrWPbBhuPoZjFNOhu8YqgC/F3z9PYy",
+      "role": "manager"
+    },
+    {
+      "id": "u3",
+      "name": "Sales Rep",
+      "email": "rep@example.com",
+      "passwordHash": "$2b$10$NjBsdWEJ1.fg/Rg5FQE1vOgXrWPbBhuPoZjFNOhu8YqgC/F3z9PYy",
+      "role": "rep"
+    }
+  ],
+  "leads": [
+    {
+      "id": "c69dffac-b7ae-46ef-952a-a644a5e8305f",
+      "name": "New Test Lead",
+      "email": "newtest@example.com",
+      "phone": "555-123-4567",
+      "status": "Qualified",
+      "ownerId": "u3"
+    },
+    {
+      "id": "3ec77832-b60e-4e31-8502-a0f31d6bfd32",
+      "name": "Rekha Bk",
+      "email": "rekhaxyz@example.com",
+      "phone": "10101010112",
+      "status": "Qualified",
+      "ownerId": "u3"
+    },
+    {
+      "id": "0cce1b30-7302-490b-ab21-e604fdfbc512",
+      "name": "Test Lead 3",
+      "email": "test3@example.com",
+      "phone": "555-999-0000",
+      "status": "New",
+      "ownerId": "u3"
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "fbe4e544-4869-453d-b7f5-9efef37971b9",
+      "title": "Test Opportunity",
+      "value": 7500,
+      "stage": "Proposal",
+      "ownerId": "u3",
+      "leadId": "c69dffac-b7ae-46ef-952a-a644a5e8305f"
+    },
+    {
+      "id": "e8ab9e9f-2993-4433-ad9c-3c9abf38b362",
+      "title": "Rekha Bk - New Opportunity",
+      "value": 1000,
+      "stage": "Discovery",
+      "ownerId": "u3",
+      "leadId": "3ec77832-b60e-4e31-8502-a0f31d6bfd32"
+    }
+  ]
+}
